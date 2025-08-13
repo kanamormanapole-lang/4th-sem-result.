@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>4th Semester Results</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        img {
+            width: 400px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        audio {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>4th Semester Results Are Out!</h1>
+    <p>Click the image to see your result!</p>
+    <img src="https://i.imgur.com/dogmeme.jpg" alt="Laughing Dog" id="dog">
+    
+    <audio id="laugh" src="https://www.soundjay.com/human/laugh-01.mp3"></audio>
+
+    <script>
+        const dog = document.getElementById('dog');
+        const laugh = document.getElementById('laugh');
+
+        dog.addEventListener('click', () => {
+            laugh.play();
+            alert("Ha ha ha! Gotcha! 😎");
+        });
+    </script>
+</body>
+</html>
